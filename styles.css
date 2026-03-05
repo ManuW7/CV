@@ -1,0 +1,494 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --red: #ff2f37;
+}
+
+.wrapper {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 75px 0 75px;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: "Montserrat";
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hello {
+  margin-top: 50px;
+  font-size: 10em;
+}
+
+.my_name_is {
+  color: var(--red);
+  font-size: 5em;
+  font-style: italic;
+}
+
+.name {
+  font-style: italic;
+  font-size: 4em;
+  margin-top: 200px;
+  z-index: 2;
+  margin-right: 50px;
+}
+
+.my_photo {
+  position: absolute;
+  margin-top: 50px;
+  max-width: 500px;
+  margin-left: auto;
+  right: 250px;
+  top: 15%;
+  border-radius: 10px;
+}
+
+.educationHeader,
+.techStackHeader,
+.contactMeHeader {
+  margin-top: 100px;
+  font-size: 6em;
+}
+
+.educationCard {
+  border: 2px solid white;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 20px;
+  transition: all 0.3s ease-in-out;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.educationCard h3 {
+  font-size: 3em;
+}
+
+.educationCard .main_education_info h4 {
+  font-size: 1.5em;
+  margin-top: 30px;
+}
+
+.educationCard p {
+  margin-top: 5px;
+}
+
+.educationDescriptionDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: end;
+}
+
+.higherEducation {
+  margin-top: 20px;
+}
+
+.EducationSectionHeader {
+  font-size: 3em;
+  color: var(--red);
+  margin-top: 50px;
+}
+
+.arrows {
+  color: var(--red);
+  font-size: 2em;
+  margin-bottom: -20px;
+  opacity: 1;
+}
+
+.additionalInfo {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+  margin-top: 0;
+  display: flex;
+}
+
+.educationCard.expanded .additionalInfo {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.ITMO {
+  cursor: pointer;
+}
+
+.educationCard.expanded .years {
+  position: relative;
+  top: 220px;
+}
+
+.additionalInfoHeader {
+  font-size: 1.25em;
+  margin-top: 30px;
+}
+
+.softSkills {
+  margin-left: 50px;
+}
+
+.additionalInfo ul {
+  padding: 0 20px;
+}
+
+.ITMO:hover {
+  background-color: #ae6b9a;
+  border: 2px solid rgba(0, 0, 0, 0);
+  transform: translateY(-10px);
+}
+
+.techStackContainer {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 0 10px;
+  gap: 80px;
+  margin-top: 100px;
+}
+
+.techStackItem {
+  min-height: 175px;
+  border-radius: 15px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.techImage {
+  width: 150px;
+  height: auto;
+}
+
+.aboutMe {
+  margin-top: 150px;
+}
+
+.aboutMeHeader {
+  font-size: 4em;
+  margin: 20px 0;
+}
+
+.aboutMeHeaderDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.aboutMeAnnotation {
+  font-size: 3em;
+  color: black;
+  transition: transform 0.3s ease;
+}
+
+.aboutMeDiv:hover {
+  cursor: pointer;
+}
+
+.infoAboutMe {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+  margin-top: 0;
+}
+
+.infoAboutMe.infoOpened {
+  max-height: 2000px;
+  opacity: 1;
+  padding-bottom: 20px;
+}
+
+.aboutMe h4 {
+  font-size: 2em;
+  color: var(--red);
+}
+
+.someCommonInfo,
+.hobbiesInfo,
+.lookingInfo {
+  margin-top: 10px;
+  font-size: 1.25em;
+}
+
+.textWrapper {
+  max-width: 750px;
+}
+
+.hobbiesDiv,
+.lookingForwardTo {
+  margin-top: 30px;
+}
+
+.textAndPictureContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mePhoneImage {
+  max-width: 400px;
+  border-radius: 20px;
+  margin-right: 20px;
+}
+
+.feelFreeHeader {
+  font-size: 2em;
+  color: var(--red);
+  margin-top: 25px;
+}
+
+.telegramLogoDiv,
+.githubLogoDiv {
+  margin-top: 50px;
+  background-color: var(--red);
+  display: flex;
+  max-width: 200px;
+}
+
+.telegramLogoDiv {
+  margin-top: 10px;
+}
+
+.githubLogoDiv {
+  margin-top: -10px;
+}
+
+.telegramLogo,
+.githubLogo {
+  max-width: 100px;
+}
+
+.logosDiv {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.a {
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+
+footer {
+  margin-top: 100px;
+  background-color: rgba(128, 128, 128, 0.242);
+  text-align: center;
+  padding: 50px;
+}
+
+footer p {
+  color: rgb(178, 178, 178);
+}
+
+.haveANiceDay {
+  margin-bottom: 20px;
+}
+
+.aboutMeAnnotationDiv {
+  background-color: white;
+  padding: 0 15px;
+  border-radius: 20px;
+}
+
+.aboutMeDiv.active .aboutMeAnnotation {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 1200px) {
+  .wrapper {
+    padding: 0 30px;
+  }
+
+  .hello {
+    font-size: 12vw;
+  }
+
+  .my_name_is {
+    font-size: 6vw;
+  }
+
+  .name {
+    font-size: 5vw;
+    margin-top: 5vh;
+  }
+
+  .my_photo {
+    position: relative;
+    top: auto;
+    right: auto;
+    max-width: 60vw;
+    margin-top: 3vh;
+  }
+
+  .educationHeader,
+  .techStackHeader,
+  .contactMeHeader {
+    font-size: 3.5em;
+    margin-top: 50px;
+  }
+
+  .educationCard h3 {
+    font-size: 2em;
+  }
+
+  .educationCard .main_education_info h4 {
+    font-size: 1.2em;
+    margin-top: 20px;
+  }
+
+  .techStackContainer {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 50px;
+  }
+
+  .techStackItem {
+    min-height: 125px;
+    padding: 15px;
+  }
+
+  .techImage {
+    width: 100px;
+  }
+
+  .aboutMeHeader {
+    font-size: 3em;
+  }
+
+  .textAndPictureContainer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .textWrapper {
+    max-width: 100%;
+  }
+
+  .mePhoneImage {
+    max-width: 250px;
+    margin: 20px 0 0 0;
+  }
+
+  .feelFreeHeader {
+    font-size: 1.5em;
+  }
+
+  .logosDiv {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .education {
+    margin-top: 50vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .education {
+    margin-top: 25vh;
+  }
+  .hello {
+    font-size: 14vw;
+  }
+
+  .my_name_is {
+    font-size: 7vw;
+  }
+
+  .name {
+    font-size: 6vw;
+  }
+
+  .my_photo {
+    max-width: 80vw;
+  }
+
+  .educationHeader,
+  .techStackHeader,
+  .contactMeHeader {
+    font-size: 3em;
+  }
+
+  .educationCard h3 {
+    font-size: 1.5em;
+  }
+
+  .techStackContainer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .techImage {
+    width: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hello {
+    font-size: 3em;
+  }
+
+  .my_name_is {
+    font-size: 2em;
+  }
+
+  .name {
+    font-size: 1.5em;
+    margin-top: 80px;
+  }
+
+  .educationHeader,
+  .techStackHeader,
+  .contactMeHeader {
+    font-size: 2em;
+  }
+
+  .educationCard h3 {
+    font-size: 1.2em;
+  }
+
+  .techStackContainer {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .techImage {
+    width: 60px;
+  }
+
+  .textAndPictureContainer {
+    flex-direction: column;
+  }
+
+  .mePhoneImage {
+    max-width: 200px;
+  }
+
+  .feelFreeHeader {
+    font-size: 1.2em;
+  }
+}
